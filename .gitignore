@@ -1,0 +1,36 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 临时文件
+*.tmp
+
+# 内部配置文件（不推送到公开仓库）
+AGENTS.md
+SOUL.md
+IDENTITY.md
+USER.md
+TOOLS.md
+BOOTSTRAP.md
+HEARTBEAT.md
+
+# memory 文件夹
+memory/
+
+# canvas 文件夹
+canvas/
+
+# skills 文件夹
+skills/
+
+# 其他项目文件
+plane_tank_battle.py
